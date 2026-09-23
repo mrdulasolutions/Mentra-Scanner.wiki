@@ -18,6 +18,24 @@ We do **not** fork the SDK. Pin it in your `project.yml` (or Xcode SPM) and keep
 
 Official API reference: [Mentra Bluetooth SDK overview](https://docs.mentraglass.com/bluetooth-sdk/overview).
 
+```mermaid
+flowchart TB
+    subgraph MentraSDK["Mentra Bluetooth SDK (Mentra)"]
+        SDK["BLE connect · Wi-Fi · startStream / stopStream"]
+    end
+    subgraph BoltOns["Bolt-ons (this repo)"]
+        WHIP["WHIP receive"]
+        Vision["Vision decode"]
+        Store["JPEG + SQLite"]
+        UI["SwiftUI UI"]
+    end
+    Glasses["Glasses OS"] --> SDK
+    SDK --> WHIP
+    WHIP --> Vision
+    Vision --> Store
+    Store --> UI
+```
+
 ## What to copy vs what to depend on
 
 **Depend on SPM (theirs):**

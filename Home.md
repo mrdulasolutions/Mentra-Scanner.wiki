@@ -1,6 +1,6 @@
 # Mentra Scanner wiki
 
-Welcome. This wiki walks you from “what are Mentra glasses?” to “how do I lift the WHIP receiver into my own iOS app?”
+Welcome. This wiki walks you from “what are Mentra glasses?” to “how do I lift the WHIP receiver into my own iOS app?” Use the **sidebar** for the same reading order on every page.
 
 **Mentra Scanner** is an independent iPhone client for **Mentra Live** glasses. It is not an official Mentra product. “Mentra” and “Mentra Live” are trademarks of their respective owners; we use those names only to describe compatibility.
 

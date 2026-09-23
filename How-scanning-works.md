@@ -10,6 +10,14 @@
 4. When the same code stays **stable** for a short moment, the app **freezes that frame**, reads the barcode (and label text only if you enabled OCR in Settings), and saves a **JPEG** plus a **database record** on the phone.  
 5. The **stream keeps going** — capture does not pause WHIP for a separate glasses photo.
 
+```mermaid
+flowchart LR
+    Glasses --> PhoneWiFi["Phone Wi-Fi"]
+    PhoneWiFi --> LiveFrame["Live frame"]
+    LiveFrame --> ReadCode["Read code"]
+    ReadCode --> SaveJPEG["Save JPEG"]
+```
+
 Manual **Save** uses the same idea: snapshot the current frame while live view runs.
 
 Nothing is uploaded by default. Deletes happen when you remove the app or clear data at the OS level.

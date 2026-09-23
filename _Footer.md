@@ -1,0 +1,1 @@
+Original code and documentation: [Apache License 2.0](https://github.com/mrdulasolutions/Mentra-Scanner/blob/main/LICENSE) · [NOTICE](https://github.com/mrdulasolutions/Mentra-Scanner/blob/main/NOTICE) · [Mentra Scanner repository](https://github.com/mrdulasolutions/Mentra-Scanner)

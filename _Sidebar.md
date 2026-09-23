@@ -1,0 +1,7 @@
+* [[Home]]
+* [[New-to-Mentra|New to Mentra]]
+* [[Using-the-app|Using the app]]
+* [[Running-the-project|Running the project]]
+* [[How-scanning-works|How scanning works]]
+* [[Build-your-own-app|Build your own app]]
+* [[License]]
